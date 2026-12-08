@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speech-signal-lab"
+version = "1.0.0"
+description = "Educational synthetic speech lab: formant synthesis, MFCC from scratch, prosody features, k-NN/centroid emotion-class classification (numpy only)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+speech-signal-lab = "speech_signal_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

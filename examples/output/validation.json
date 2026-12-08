@@ -1,0 +1,97 @@
+[
+  {
+    "name": "mel(1000 Hz) ~= 1000 mel (HTK formula)",
+    "passed": true,
+    "detail": "mel(1000) = 999.99"
+  },
+  {
+    "name": "mel -> Hz roundtrip is exact",
+    "passed": true,
+    "detail": "max abs error = 1.82e-12 Hz"
+  },
+  {
+    "name": "mel filterbank: non-negative, peak 1.0, centres increasing",
+    "passed": true,
+    "detail": "shape=(26, 257), centre bins 2..231"
+  },
+  {
+    "name": "Hamming endpoints 0.08, centre ~1.0",
+    "passed": true,
+    "detail": "w[0]=0.0800, max=1.0000"
+  },
+  {
+    "name": "pre-emphasis of constant signal",
+    "passed": true,
+    "detail": "y=[1.0, 0.03, 0.03, 0.03, 0.03]"
+  },
+  {
+    "name": "framing count formula",
+    "passed": true,
+    "detail": "frames=99, expected=99"
+  },
+  {
+    "name": "DCT-II of constant vector: only c0 non-zero",
+    "passed": true,
+    "detail": "c0=5.0990, max|c1..|=2.91e-15"
+  },
+  {
+    "name": "DCT-II matrix is orthonormal",
+    "passed": true,
+    "detail": "max deviation = 3.39e-15"
+  },
+  {
+    "name": "delta of constant MFCC sequence is zero",
+    "passed": true,
+    "detail": "max |delta| = 0.00e+00"
+  },
+  {
+    "name": "MFCC of steady 1000 Hz tone is finite and stable",
+    "passed": true,
+    "detail": "frames=49, max per-coeff std (middle frames) = 0.0000"
+  },
+  {
+    "name": "F0 recovery at 120 Hz within 3%",
+    "passed": true,
+    "detail": "estimated mean = 120.07 Hz, rel. error = 0.0005, voiced = 1.00"
+  },
+  {
+    "name": "F0 recovery at 200 Hz within 3%",
+    "passed": true,
+    "detail": "estimated mean = 200.05 Hz, rel. error = 0.0002, voiced = 1.00"
+  },
+  {
+    "name": "RMS of sine = A/sqrt(2)",
+    "passed": true,
+    "detail": "rms=0.5633, expected=0.5657"
+  },
+  {
+    "name": "ZCR of 1000 Hz sine ~= 2f/fs",
+    "passed": true,
+    "detail": "zcr=0.1241, expected~0.1250"
+  },
+  {
+    "name": "spectral centroid of 1000 Hz tone within one FFT bin",
+    "passed": true,
+    "detail": "centroid=999.9 Hz, bin=31.2 Hz"
+  },
+  {
+    "name": "confusion matrix row sums = class counts",
+    "passed": true,
+    "detail": "row sums=[3, 2, 1, 4]"
+  },
+  {
+    "name": "k-NN fits trivially separable data",
+    "passed": true,
+    "detail": "pred=['neutral', 'neutral', 'angry', 'angry']"
+  },
+  {
+    "name": "same seed regenerates identical waveforms",
+    "passed": true,
+    "detail": "8 utterances compared sample-for-sample"
+  },
+  {
+    "name": "stratified split is disjoint, complete, 30% test",
+    "passed": true,
+    "detail": "train=28, test=12"
+  }
+]

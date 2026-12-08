@@ -1,0 +1,34 @@
+{
+  "dataset": {
+    "n_total": 120,
+    "per_class": {
+      "neutral": {
+        "count": 30,
+        "mean_duration_s": 0.8097770833333333,
+        "mean_f0_hz": 121.64194545211409
+      },
+      "happy": {
+        "count": 30,
+        "mean_duration_s": 0.6464854166666666,
+        "mean_f0_hz": 175.77748817951021
+      },
+      "sad": {
+        "count": 30,
+        "mean_duration_s": 1.10374375,
+        "mean_f0_hz": 94.55531500516865
+      },
+      "angry": {
+        "count": 30,
+        "mean_duration_s": 0.6915395833333334,
+        "mean_f0_hz": 150.34752309855358
+      }
+    }
+  },
+  "n_features": 52,
+  "n_train": 84,
+  "n_test": 36,
+  "knn_accuracy": 0.8888888888888888,
+  "centroid_accuracy": 0.9722222222222222,
+  "mean_f0_rel_error": 0.01827641892426924,
+  "max_f0_rel_error": 0.09923423062984274
+}
